@@ -26,8 +26,8 @@
     "fastify": "^5.12.7"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "@typescript-eslint/eslint-plugin": "^8.72.0",
+    "@types/node": "^24.19.5",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.46.4",
     "eslint": "^9.39.1",
     "typescript": "^5.9.3",
